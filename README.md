@@ -46,6 +46,12 @@ cd rsl_rl
 pip install -e .
 ```
 
+## UW fork
+
+This branch is upstream `main` plus one change: `EmpiricalNormalization` clamps its normalized outputs and
+winsorizes inputs before they update the running statistics, so one simulator glitch cannot rescale an
+observation for the rest of a run. The reward normalizer is unchanged.
+
 ## Citation
 
 If you use RSL-RL in your research, please cite the [paper](https://arxiv.org/abs/2509.10771):
